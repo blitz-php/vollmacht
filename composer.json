@@ -95,10 +95,5 @@
         "cs:fix": "Corrige le style de codage.",
         "test": "Exécute les tests unitaires.",
         "ci": "Script d'intégration continue complet."
-    },
-    "extra": {
-        "branch-alias": {
-            "dev-main": "1.x-dev"
-        }
     }
 }
